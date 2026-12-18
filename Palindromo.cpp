@@ -1,6 +1,4 @@
 #include <iostream>
-#include <conio.h>
-#include <stdio.h>
 #include <string>
 
 bool palindromo(const std::string &w ,int inicio,int fin); // Se declara la funcion usando los mismos parametros y referencias
